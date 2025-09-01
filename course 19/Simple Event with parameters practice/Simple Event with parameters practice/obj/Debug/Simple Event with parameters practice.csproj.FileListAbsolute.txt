@@ -1,0 +1,13 @@
+c:\users\administrator\documents\visual studio 2012\Projects\Simple Event with parameters practice\Simple Event with parameters practice\bin\Debug\Simple Event with parameters practice.exe.config
+c:\users\administrator\documents\visual studio 2012\Projects\Simple Event with parameters practice\Simple Event with parameters practice\bin\Debug\Simple Event with parameters practice.exe
+c:\users\administrator\documents\visual studio 2012\Projects\Simple Event with parameters practice\Simple Event with parameters practice\bin\Debug\Simple Event with parameters practice.pdb
+c:\users\administrator\documents\visual studio 2012\Projects\Simple Event with parameters practice\Simple Event with parameters practice\obj\Debug\Simple Event with parameters practice.csprojResolveAssemblyReference.cache
+c:\users\administrator\documents\visual studio 2012\Projects\Simple Event with parameters practice\Simple Event with parameters practice\obj\Debug\Simple_Event_with_parameters_practice.Form1.resources
+c:\users\administrator\documents\visual studio 2012\Projects\Simple Event with parameters practice\Simple Event with parameters practice\obj\Debug\Simple_Event_with_parameters_practice.Properties.Resources.resources
+c:\users\administrator\documents\visual studio 2012\Projects\Simple Event with parameters practice\Simple Event with parameters practice\obj\Debug\Simple_Event_with_parameters_practice.ucMiniCalculator.resources
+c:\users\administrator\documents\visual studio 2012\Projects\Simple Event with parameters practice\Simple Event with parameters practice\obj\Debug\Simple Event with parameters practice.csproj.GenerateResource.Cache
+c:\users\administrator\documents\visual studio 2012\Projects\Simple Event with parameters practice\Simple Event with parameters practice\obj\Debug\Simple Event with parameters practice.exe
+c:\users\administrator\documents\visual studio 2012\Projects\Simple Event with parameters practice\Simple Event with parameters practice\obj\Debug\Simple Event with parameters practice.pdb
+E:\working tree\projects to push\Programming Advices\course 19\Simple Event with parameters practice\Simple Event with parameters practice\bin\Debug\Simple Event with parameters practice.exe.config
+E:\working tree\projects to push\Programming Advices\course 19\Simple Event with parameters practice\Simple Event with parameters practice\obj\Debug\Simple Event with parameters practice.exe
+E:\working tree\projects to push\Programming Advices\course 19\Simple Event with parameters practice\Simple Event with parameters practice\obj\Debug\Simple Event with parameters practice.pdb

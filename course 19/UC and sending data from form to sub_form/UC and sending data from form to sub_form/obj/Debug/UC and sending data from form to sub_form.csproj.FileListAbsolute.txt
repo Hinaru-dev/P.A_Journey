@@ -1,0 +1,19 @@
+C:\Users\Administrator\Documents\Visual Studio 2012\Projects\WindowsFormsApplication1\WindowsFormsApplication1\bin\Debug\WindowsFormsApplication1.exe.config
+C:\Users\Administrator\Documents\Visual Studio 2012\Projects\WindowsFormsApplication1\WindowsFormsApplication1\obj\Debug\WindowsFormsApplication1.exe
+C:\Users\Administrator\Documents\Visual Studio 2012\Projects\WindowsFormsApplication1\WindowsFormsApplication1\obj\Debug\WindowsFormsApplication1.pdb
+C:\Users\Administrator\Documents\Visual Studio 2012\Projects\WindowsFormsApplication1\WindowsFormsApplication1\bin\Debug\WindowsFormsApplication1.exe
+C:\Users\Administrator\Documents\Visual Studio 2012\Projects\WindowsFormsApplication1\WindowsFormsApplication1\bin\Debug\WindowsFormsApplication1.pdb
+C:\Users\Administrator\Documents\Visual Studio 2012\Projects\WindowsFormsApplication1\WindowsFormsApplication1\obj\Debug\WindowsFormsApplication1.Form1.resources
+C:\Users\Administrator\Documents\Visual Studio 2012\Projects\WindowsFormsApplication1\WindowsFormsApplication1\obj\Debug\WindowsFormsApplication1.Properties.Resources.resources
+C:\Users\Administrator\Documents\Visual Studio 2012\Projects\WindowsFormsApplication1\WindowsFormsApplication1\obj\Debug\WindowsFormsApplication1.ucCalculator.resources
+C:\Users\Administrator\Documents\Visual Studio 2012\Projects\WindowsFormsApplication1\WindowsFormsApplication1\obj\Debug\UC and sending data from form to sub_form.csproj.GenerateResource.Cache
+C:\Users\Administrator\Documents\Visual Studio 2012\Projects\UC and sending data from form to sub_form\UC and sending data from form to sub_form\bin\Debug\WindowsFormsApplication1.exe.config
+C:\Users\Administrator\Documents\Visual Studio 2012\Projects\UC and sending data from form to sub_form\UC and sending data from form to sub_form\obj\Debug\WindowsFormsApplication1.exe
+C:\Users\Administrator\Documents\Visual Studio 2012\Projects\UC and sending data from form to sub_form\UC and sending data from form to sub_form\obj\Debug\WindowsFormsApplication1.pdb
+C:\Users\Administrator\Documents\Visual Studio 2012\Projects\UC and sending data from form to sub_form\UC and sending data from form to sub_form\bin\Debug\WindowsFormsApplication1.exe
+C:\Users\Administrator\Documents\Visual Studio 2012\Projects\UC and sending data from form to sub_form\UC and sending data from form to sub_form\bin\Debug\WindowsFormsApplication1.pdb
+C:\Users\Administrator\Documents\Visual Studio 2012\Projects\UC and sending data from form to sub_form\UC and sending data from form to sub_form\obj\Debug\UC and sending data from form to sub_form.csprojResolveAssemblyReference.cache
+C:\Users\Administrator\Documents\Visual Studio 2012\Projects\UC and sending data from form to sub_form\UC and sending data from form to sub_form\obj\Debug\WindowsFormsApplication1.Form1.resources
+C:\Users\Administrator\Documents\Visual Studio 2012\Projects\UC and sending data from form to sub_form\UC and sending data from form to sub_form\obj\Debug\WindowsFormsApplication1.Properties.Resources.resources
+C:\Users\Administrator\Documents\Visual Studio 2012\Projects\UC and sending data from form to sub_form\UC and sending data from form to sub_form\obj\Debug\WindowsFormsApplication1.ucCalculator.resources
+C:\Users\Administrator\Documents\Visual Studio 2012\Projects\UC and sending data from form to sub_form\UC and sending data from form to sub_form\obj\Debug\UC and sending data from form to sub_form.csproj.GenerateResource.Cache

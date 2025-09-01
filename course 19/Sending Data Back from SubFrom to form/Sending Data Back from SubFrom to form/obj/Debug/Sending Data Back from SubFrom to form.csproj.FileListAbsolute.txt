@@ -1,0 +1,22 @@
+C:\Users\Administrator\Documents\Visual Studio 2012\Projects\WindowsFormsApplication1\Sending Data Back from SubFrom to form\obj\Debug\Sending_Data_Back_from_SubFrom_to_form.Form1.resources
+C:\Users\Administrator\Documents\Visual Studio 2012\Projects\WindowsFormsApplication1\Sending Data Back from SubFrom to form\obj\Debug\Sending_Data_Back_from_SubFrom_to_form.Form2.resources
+C:\Users\Administrator\Documents\Visual Studio 2012\Projects\WindowsFormsApplication1\Sending Data Back from SubFrom to form\obj\Debug\Sending_Data_Back_from_SubFrom_to_form.Properties.Resources.resources
+C:\Users\Administrator\Documents\Visual Studio 2012\Projects\WindowsFormsApplication1\Sending Data Back from SubFrom to form\obj\Debug\Sending Data Back from SubFrom to form.csproj.GenerateResource.Cache
+C:\Users\Administrator\Documents\Visual Studio 2012\Projects\WindowsFormsApplication1\Sending Data Back from SubFrom to form\bin\Debug\Sending Data Back from SubFrom to form.exe.config
+C:\Users\Administrator\Documents\Visual Studio 2012\Projects\WindowsFormsApplication1\Sending Data Back from SubFrom to form\bin\Debug\Sending Data Back from SubFrom to form.exe
+C:\Users\Administrator\Documents\Visual Studio 2012\Projects\WindowsFormsApplication1\Sending Data Back from SubFrom to form\bin\Debug\Sending Data Back from SubFrom to form.pdb
+C:\Users\Administrator\Documents\Visual Studio 2012\Projects\WindowsFormsApplication1\Sending Data Back from SubFrom to form\obj\Debug\Sending Data Back from SubFrom to form.exe
+C:\Users\Administrator\Documents\Visual Studio 2012\Projects\WindowsFormsApplication1\Sending Data Back from SubFrom to form\obj\Debug\Sending Data Back from SubFrom to form.pdb
+C:\Users\Administrator\Documents\Visual Studio 2012\Projects\Sending Data Back from SubFrom to form\bin\Debug\Sending Data Back from SubFrom to form.exe.config
+C:\Users\Administrator\Documents\Visual Studio 2012\Projects\Sending Data Back from SubFrom to form\obj\Debug\Sending Data Back from SubFrom to form.exe
+C:\Users\Administrator\Documents\Visual Studio 2012\Projects\Sending Data Back from SubFrom to form\obj\Debug\Sending Data Back from SubFrom to form.pdb
+E:\working tree\projects to push\Programming Advices\course 19\Sending Data Back from SubFrom to form\Sending Data Back from SubFrom to form\bin\Debug\Sending Data Back from SubFrom to form.exe.config
+E:\working tree\projects to push\Programming Advices\course 19\Sending Data Back from SubFrom to form\Sending Data Back from SubFrom to form\obj\Debug\Sending Data Back from SubFrom to form.exe
+E:\working tree\projects to push\Programming Advices\course 19\Sending Data Back from SubFrom to form\Sending Data Back from SubFrom to form\obj\Debug\Sending Data Back from SubFrom to form.pdb
+E:\working tree\projects to push\Programming Advices\course 19\Sending Data Back from SubFrom to form\Sending Data Back from SubFrom to form\obj\Debug\Sending Data Back from SubFrom to form.csprojResolveAssemblyReference.cache
+E:\working tree\projects to push\Programming Advices\course 19\Sending Data Back from SubFrom to form\Sending Data Back from SubFrom to form\obj\Debug\Sending_Data_Back_from_SubFrom_to_form.Form1.resources
+E:\working tree\projects to push\Programming Advices\course 19\Sending Data Back from SubFrom to form\Sending Data Back from SubFrom to form\obj\Debug\Sending_Data_Back_from_SubFrom_to_form.Form2.resources
+E:\working tree\projects to push\Programming Advices\course 19\Sending Data Back from SubFrom to form\Sending Data Back from SubFrom to form\obj\Debug\Sending_Data_Back_from_SubFrom_to_form.Properties.Resources.resources
+E:\working tree\projects to push\Programming Advices\course 19\Sending Data Back from SubFrom to form\Sending Data Back from SubFrom to form\obj\Debug\Sending Data Back from SubFrom to form.csproj.GenerateResource.Cache
+E:\working tree\projects to push\Programming Advices\course 19\Sending Data Back from SubFrom to form\Sending Data Back from SubFrom to form\bin\Debug\Sending Data Back from SubFrom to form.exe
+E:\working tree\projects to push\Programming Advices\course 19\Sending Data Back from SubFrom to form\Sending Data Back from SubFrom to form\bin\Debug\Sending Data Back from SubFrom to form.pdb
